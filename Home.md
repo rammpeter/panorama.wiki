@@ -1,1 +1,5 @@
-Welcome to the Panorama wiki!
+# Usage hints for Panorama
+
+[Login to target database](https://github.com/rammpeter/Panorama/wiki/Login-to-target-database)<br>
+[Security aspects](https://github.com/rammpeter/Panorama/wiki/Security-aspects)
+

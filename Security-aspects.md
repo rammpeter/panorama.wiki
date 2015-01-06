@@ -1,0 +1,3 @@
+* Password for Oracle connection is stored encrypted in memory at server side during your browser session
+* if "save login" is checked in login dialog, then connection info with encrypted password is stored as cookie in your local browser
+* the key used for password encryption can be modified by setting environment variable SECRET_KEY_BASE to your private string value before running "java -jar Panorama.war"
