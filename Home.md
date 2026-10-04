@@ -1,1 +1,1 @@
-The wiki is located at https://gitlab.com/rammpeter/panorama/wiki/index.md 
+The wiki is located at https://gitlab.com/rammpeter/panorama/blob/master/wiki/index.md 
