@@ -6,5 +6,5 @@ You can view it directly with Obsidian:
 
 or ask your questions with a LLM prompt:
 - Clone the repo to your local storage
-- locate your LLM prompt to <repo>/wiki
+- locate your LLM prompt to `<repo>/wiki`
 - ask with the skill `/wiki-query <your prompt>`
