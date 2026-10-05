@@ -2,9 +2,9 @@ There is an AI-generated wiki inside the repo at https://github.com/rammpeter/pa
 
 You can view it directly with Obsidian: 
 - Clone the repo to your local storage
-- Open an existing vault with Obsidian at <repo>/wiki/wiki
+- Open an existing vault with Obsidian at `<repo>/wiki/wiki`
 
 or ask your questions with a LLM prompt:
 - Clone the repo to your local storage
-- locate your LLM prompt to <repo>/wiki/wiki
+- locate your LLM prompt to <repo>/wiki
 - ask with the skill `/wiki-query <your prompt>`
