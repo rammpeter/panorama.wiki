@@ -1,2 +1,1 @@
-The wiki is located at 
-https://github.com/rammpeter/panorama/blob/master/wiki/index.md
+There is an AI-generated wiki inside the repo at https://github.com/rammpeter/panorama/blob/master/wiki/wiki.
