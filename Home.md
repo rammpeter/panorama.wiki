@@ -1,4 +1,4 @@
-There is an AI-generated wiki inside the repo at https://github.com/rammpeter/panorama/blob/master/wiki/wiki.
+There is an AI-generated wiki inside the repo at https://github.com/rammpeter/panorama/blob/master/wiki/wiki which can be used as source for a LLM or read directly.
 
 You can view it directly in Github: 
 - Open the [overwiew page](https://github.com/rammpeter/panorama/blob/master/wiki/wiki/overview.md)
