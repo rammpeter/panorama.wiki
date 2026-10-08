@@ -1,7 +1,7 @@
 There is an AI-generated wiki inside the repo at https://github.com/rammpeter/panorama/blob/master/wiki/wiki.
 
-You can view it directly with Obsidian: 
-- Clone the repo to your local storage
+You can view it directly in Github: 
+- Open the [index page](https://github.com/rammpeter/panorama/blob/master/wiki/index.md)
 - Open an existing vault with Obsidian at `<repo>/wiki/wiki`
 
 or ask your questions with a LLM prompt:
